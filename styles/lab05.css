@@ -1,0 +1,86 @@
+/*
+filename: lab05.css
+author: [Htoo Aung Than Htaik]
+created: [8.4.2026]
+last modified: [11.4.2026]
+description: Styles for lab05.html
+*/
+
+/* Universal selector - sets default font and colour for all elements */
+* {
+    font-family: calibri, sans-serif;
+    color: #2F4F4F;
+}
+
+/* Heading 1 - purple, double size, bold */
+h1 {
+    color: purple;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* Heading 2 - teal RGB, bold, 1.5em */
+h2 {
+    color: rgb(0, 128, 128);
+    font-weight: bold;
+    font-size: 1.5em;
+}
+
+/* Group selector - all headings use arial */
+h1, h2, h3 {
+    font-family: arial, sans-serif;
+}
+
+/* Aside and footer italic */
+aside, footer {
+    font-style: italic;
+}
+
+/* Table, th, td borders */
+table, th, td {
+    border: 1px solid black;
+}
+
+/* ID selector - centre-align Images heading */
+#images {
+    text-align: center;
+}
+
+/* ID selector - red colour for Headings h3 */
+#headings-h3 {
+    color: red;
+}
+
+/* Class selector - special characters styling */
+.special {
+    color: darkorange;
+    font-weight: bold;
+}
+
+/* Class selector - right-align month row headings */
+.month {
+    text-align: right;
+}
+
+/* Contextual selector - nav hyperlinks */
+nav a {
+    text-decoration: none;
+    padding: 0.2em 0.6em;
+    border: 4px solid #ccc;
+}
+
+/* Contextual selector - square bullets for nested unordered lists inside ordered lists */
+ol ul {
+    list-style-type: square;
+}
+
+/* Pseudo class - hide aside on hover */
+aside:hover {
+    display: none;
+}
+
+/* Pseudo class - nav menu item hover effect */
+nav a:hover {
+    background-color: lightblue;
+    border-color: darkblue;
+}
